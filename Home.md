@@ -1,4 +1,4 @@
-## LineNavigator
+### LineNavigator
 [LineNavigator](https://github.com/anpur/client-line-navigator/wiki/LineNavigator-API) is simple class, which allows you to work with any text files.
 Features are:
 - Read whole file line by line
@@ -6,7 +6,8 @@ Features are:
 - Find lines matching regular expression starting from index
 - Finding all lines, matching regular pattern
 
-FileNavigator is a wrapper for LineNavigator to work with HTML5 files locally, right in clients browser.
+### FileNavigator
+[FileNavigator](https://github.com/anpur/client-line-navigator/wiki/FileNavigator-API) is a wrapper for LineNavigator to work with HTML5 files locally, right in clients browser.
 Features are:
 - All features of LineNavigator
 - Get % of file processed for every operation
