@@ -13,4 +13,4 @@ Features are:
 - Get % of file processed for every operation
 - Get file size
 
-To see, how it works, check out [demo page](https://github.com/anpur/client-line-navigator/tree/master/demo), which can be opened locally.
+Try it in [jsFiddle](http://jsfiddle.net/3hmee6vb/). Clone [demo page folder](https://github.com/anpur/client-line-navigator/tree/master/demo), to see, how it works.
