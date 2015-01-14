@@ -10,7 +10,7 @@ Features are:
 [FileNavigator](https://github.com/anpur/client-line-navigator/wiki/FileNavigator-API) is a wrapper for LineNavigator to work with HTML5 files locally, right in clients browser.
 Features are:
 - All features of LineNavigator
-- Get % of file processed for every operation
+- Get % of file processed for read operations
 - Get file size
 
 FileNavigator requires HTML5 support, [check, which browsers support it](http://caniuse.com/#feat=fileapi).
