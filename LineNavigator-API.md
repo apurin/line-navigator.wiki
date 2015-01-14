@@ -21,7 +21,7 @@ options = {
 `function( index, count, callback(err, index, lines, eof) )  { ... }` Reads exact amount of lines.
 
 ### find()
-`function( regex, index, (err, index, match) ) { ... }` Finds next occurrence of regular expression starting from given index.
+`function( regex, index, callback(err, index, match) ) { ... }` Finds next occurrence of regular expression starting from given index.
 - `match` is an object with following structure: `match = {offset, length, line}` 
 - `offset` and `length` belong to match inside line
 
