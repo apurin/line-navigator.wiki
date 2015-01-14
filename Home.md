@@ -1,4 +1,5 @@
-LineNavigator is simple class, which allows you to work with any text files.
+## LineNavigator
+[LineNavigator](https://github.com/anpur/client-line-navigator/wiki/LineNavigator-API) is simple class, which allows you to work with any text files.
 Features are:
 - Read whole file line by line
 - Read random line by index (each access saves milestone info to optimize future ones)
