@@ -8,7 +8,10 @@
 ### Check it out
 Try it in [jsFiddle](http://jsfiddle.net/3hmee6vb/). Clone [demo page folder](https://github.com/anpur/client-line-navigator/tree/master/demo), to see, how it works.
 
-### LineNavigator
+### Structure
+Solution consists of two classes: `LineNavigator` which holds the general logic and its `FileNavigator` wrapper, which injects functions specific for HTML5 access. To use them instantly - add both of them in described order and instantiate FileNavigator.
+
+#### LineNavigator
 [LineNavigator](https://github.com/anpur/client-line-navigator/wiki/LineNavigator-API) is a simple class, which allows you to work with any text files without reading it whole to memory.
 Features are:
 - Read whole file line by line
@@ -16,7 +19,7 @@ Features are:
 - Find lines matching regular expression starting from index
 - Finding all lines, matching regular pattern
 
-### FileNavigator
+#### FileNavigator
 [FileNavigator](https://github.com/anpur/client-line-navigator/wiki/FileNavigator-API) is a wrapper for LineNavigator to work with HTML5 files locally, right in clients browser.
 Features are:
 - All features of LineNavigator
