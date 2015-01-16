@@ -9,7 +9,7 @@
 Try it in [jsFiddle](http://jsfiddle.net/3hmee6vb/). Clone [demo page folder](https://github.com/anpur/client-line-navigator/tree/master/demo), to see, how it works.
 
 ### Structure
-Solution consists of two classes: `LineNavigator` which holds the general logic and its `FileNavigator` wrapper, which injects functions specific for HTML5 access. To use them instantly - add both of them in described order and instantiate FileNavigator.
+Solution consists of two classes: `LineNavigator` which holds the general logic and its wrapper `FileNavigator` which injects functions specific for HTML5 File API. To use them - add both of them in described order and instantiate FileNavigator with File instance.
 
 #### LineNavigator
 [LineNavigator](https://github.com/anpur/client-line-navigator/wiki/LineNavigator-API) is a simple class, which allows you to work with any text files without reading it whole to memory.
