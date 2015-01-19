@@ -6,7 +6,7 @@
 - Tiny codebase and no dependencies: less than 3 KB.
 
 ### Check it out
-Try it in [jsFiddle](http://jsfiddle.net/3hmee6vb/). Clone [demo page folder](https://github.com/anpur/client-line-navigator/tree/master/demo), to see, how it works.
+Try it in [jsFiddle](http://jsfiddle.net/3hmee6vb/1/). Clone [demo page folder](https://github.com/anpur/client-line-navigator/tree/master/demo), to see, how it works.
 
 ### Structure
 Solution consists of two classes: `LineNavigator` which holds the general logic and its wrapper `FileNavigator` which injects functions specific for HTML5 File API. To use them - add both of them in described order and instantiate FileNavigator with File instance.
